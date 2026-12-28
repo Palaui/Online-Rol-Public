@@ -1,0 +1,15 @@
+Online-Rol
+Copyright 2026 Marc Palau (https://github.com/Palaui)
+
+The source code and configuration of this repository are licensed under the
+Apache License, Version 2.0 (see LICENSE).
+
+That license does not cover the following parts:
+
+- The game's world, texts and design: src/content/world.json,
+  src/content/text/ and design/.
+  Copyright 2026 Marc Palau, all rights reserved.
+- public/art/ and the pictures in docs/images/: map art by 2-Minute Tabletop
+  (https://2minutetabletop.com/), under CC BY-NC 4.0 (see CREDITS.md).
+- public/audio/sfx/: sounds by Kenney (https://kenney.nl/), under CC0 1.0
+  (see CREDITS.md).

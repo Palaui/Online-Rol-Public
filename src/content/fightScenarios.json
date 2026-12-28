@@ -1,0 +1,374 @@
+{
+  "scenarios": {
+    "fight_goat_meadow": {
+      "map": "map_goat_meadow",
+      "gear": "start"
+    },
+    "fight_black_spring_meadow": {
+      "map": "map_black_spring",
+      "gear": "start",
+      "name": "El prat de l’entrada",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 10
+      },
+      "partyAt": {
+        "x": 1,
+        "y": 5
+      }
+    },
+    "fight_black_spring_bucks": {
+      "map": "map_black_spring",
+      "gear": "start",
+      "name": "Els bocs",
+      "area": {
+        "x": 16,
+        "y": 0,
+        "width": 29,
+        "height": 13
+      },
+      "partyAt": {
+        "x": 22,
+        "y": 5
+      }
+    },
+    "fight_black_spring_well": {
+      "map": "map_black_spring",
+      "gear": "start",
+      "name": "El pou",
+      "area": {
+        "x": 17,
+        "y": 13,
+        "width": 12,
+        "height": 11
+      },
+      "partyAt": {
+        "x": 18,
+        "y": 14
+      }
+    },
+    "fight_bat_cave_entrance": {
+      "map": "map_bat_cave",
+      "gear": "start",
+      "name": "L’entrada",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 16,
+        "height": 10
+      },
+      "partyAt": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    "fight_bat_cave_upper": {
+      "map": "map_bat_cave",
+      "gear": "start",
+      "name": "La galeria alta",
+      "area": {
+        "x": 16,
+        "y": 0,
+        "width": 20,
+        "height": 11
+      },
+      "partyAt": {
+        "x": 20,
+        "y": 3
+      }
+    },
+    "fight_bat_cave_lower": {
+      "map": "map_bat_cave",
+      "gear": "start",
+      "name": "La galeria baixa",
+      "area": {
+        "x": 19,
+        "y": 11,
+        "width": 17,
+        "height": 13
+      },
+      "partyAt": {
+        "x": 30,
+        "y": 12
+      }
+    },
+    "fight_bat_cave_nest": {
+      "map": "map_bat_cave",
+      "gear": "start",
+      "name": "El niu de l’aranya",
+      "area": {
+        "x": 0,
+        "y": 13,
+        "width": 19,
+        "height": 11
+      },
+      "partyAt": {
+        "x": 18,
+        "y": 20
+      }
+    },
+    "fight_bat_mother": {
+      "map": "map_bat_mother",
+      "gear": "start"
+    },
+    "fight_old_mine_entrance": {
+      "map": "map_old_mine",
+      "gear": "seasoned",
+      "name": "L’entrada",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 17,
+        "height": 10
+      },
+      "partyAt": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    "fight_old_mine_galleries": {
+      "map": "map_old_mine",
+      "gear": "seasoned",
+      "name": "Les galeries",
+      "area": {
+        "x": 17,
+        "y": 0,
+        "width": 22,
+        "height": 10
+      },
+      "partyAt": {
+        "x": 20,
+        "y": 8
+      }
+    },
+    "fight_old_mine_foreman": {
+      "map": "map_old_mine",
+      "gear": "seasoned",
+      "name": "El capatàs",
+      "area": {
+        "x": 7,
+        "y": 13,
+        "width": 15,
+        "height": 10
+      },
+      "partyAt": {
+        "x": 22,
+        "y": 18
+      }
+    },
+    "fight_old_mine_lamps": {
+      "map": "map_old_mine",
+      "gear": "seasoned",
+      "name": "Els fanals",
+      "area": {
+        "x": 22,
+        "y": 11,
+        "width": 17,
+        "height": 15
+      },
+      "partyAt": {
+        "x": 27,
+        "y": 13
+      }
+    },
+    "fight_old_mine_lake": {
+      "map": "map_old_mine_lake",
+      "gear": "seasoned"
+    },
+    "fight_old_mine_lake_order": {
+      "map": "map_old_mine_lake_order",
+      "gear": "seasoned"
+    },
+    "fight_blue_vein_first_hall": {
+      "map": "map_blue_vein",
+      "gear": "blue",
+      "name": "La primera sala",
+      "area": {
+        "x": 0,
+        "y": 0,
+        "width": 18,
+        "height": 8
+      },
+      "partyAt": {
+        "x": 2,
+        "y": 1
+      }
+    },
+    "fight_blue_vein_quartz": {
+      "map": "map_blue_vein",
+      "gear": "blue",
+      "name": "La sala del quars",
+      "area": {
+        "x": 18,
+        "y": 0,
+        "width": 14,
+        "height": 9
+      },
+      "partyAt": {
+        "x": 21,
+        "y": 4
+      }
+    },
+    "fight_blue_vein_pools": {
+      "map": "map_blue_vein",
+      "gear": "blue",
+      "name": "Les basses baixes",
+      "area": {
+        "x": 0,
+        "y": 9,
+        "width": 20,
+        "height": 7
+      },
+      "partyAt": {
+        "x": 8,
+        "y": 12
+      }
+    },
+    "fight_blue_vein_side": {
+      "map": "map_blue_vein",
+      "gear": "blue",
+      "name": "La sala del costat",
+      "area": {
+        "x": 20,
+        "y": 9,
+        "width": 12,
+        "height": 7
+      },
+      "partyAt": {
+        "x": 21,
+        "y": 12
+      }
+    },
+    "fight_blue_vein_heart": {
+      "map": "map_blue_vein",
+      "gear": "blue",
+      "name": "El cor",
+      "area": {
+        "x": 0,
+        "y": 16,
+        "width": 32,
+        "height": 6
+      },
+      "partyAt": {
+        "x": 8,
+        "y": 18
+      }
+    },
+    "fight_old_bridge": {
+      "map": "map_old_bridge",
+      "gear": "start"
+    },
+    "fight_reed_beds": {
+      "map": "map_reed_beds",
+      "gear": "start"
+    },
+    "fight_odd_gorge": {
+      "map": "map_odd_gorge",
+      "gear": "seasoned"
+    },
+    "fight_odd_reeds": {
+      "map": "map_odd_reeds",
+      "gear": "seasoned"
+    },
+    "fight_odd_bells": {
+      "map": "map_odd_bells",
+      "gear": "seasoned",
+      "partyAt": {
+        "x": 21,
+        "y": 6
+      }
+    },
+    "fight_mill_fields": {
+      "map": "map_mill_fields",
+      "gear": "start"
+    },
+    "fight_reed_twins": {
+      "map": "map_reed_twins",
+      "gear": "start"
+    },
+    "fight_hermitage_graveyard": {
+      "map": "map_hermitage_graveyard",
+      "gear": "seasoned"
+    },
+    "fight_road_wolves": {
+      "map": "map_road_wolves",
+      "gear": "start"
+    },
+    "fight_road_bats": {
+      "map": "map_road_bats",
+      "gear": "start"
+    },
+    "fight_road_moon_wolf": {
+      "map": "map_road_moon_wolf",
+      "gear": "start"
+    },
+    "fight_road_bandits": {
+      "map": "map_road_bandits",
+      "gear": "seasoned"
+    },
+    "fight_bandit_hideout": {
+      "map": "map_bandit_hideout",
+      "gear": "seasoned"
+    },
+    "fight_road_fog_light": {
+      "map": "map_road_fog_light",
+      "gear": "start"
+    },
+    "fight_road_wild_horse": {
+      "map": "map_road_wild_horse",
+      "gear": "seasoned"
+    },
+    "fight_arena_1": {
+      "map": "map_riudarenes_arena",
+      "gear": "start",
+      "challenge": "arena_1"
+    },
+    "fight_arena_2": {
+      "map": "map_riudarenes_arena",
+      "gear": "start",
+      "challenge": "arena_2"
+    },
+    "fight_arena_3": {
+      "map": "map_riudarenes_arena",
+      "gear": "start",
+      "challenge": "arena_3"
+    },
+    "fight_arena_4": {
+      "map": "map_riudarenes_arena",
+      "gear": "start",
+      "challenge": "arena_4"
+    },
+    "fight_arena_5": {
+      "map": "map_riudarenes_arena",
+      "gear": "blue",
+      "challenge": "arena_5"
+    },
+    "fight_arena_6": {
+      "map": "map_riudarenes_arena",
+      "gear": "blue",
+      "challenge": "arena_6"
+    },
+    "fight_arena_7": {
+      "map": "map_riudarenes_arena",
+      "gear": "purple",
+      "challenge": "arena_7"
+    },
+    "fight_arena_8": {
+      "map": "map_riudarenes_arena",
+      "gear": "purple",
+      "challenge": "arena_8"
+    },
+    "fight_arena_9": {
+      "map": "map_riudarenes_arena",
+      "gear": "purple",
+      "challenge": "arena_9"
+    },
+    "fight_arena_10": {
+      "map": "map_riudarenes_arena",
+      "gear": "purple",
+      "challenge": "arena_10"
+    }
+  }
+}

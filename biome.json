@@ -1,0 +1,234 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.5.15/schema.json",
+  "vcs": {
+    "enabled": true,
+    "clientKind": "git",
+    "useIgnoreFile": true
+  },
+  "files": {
+    "includes": ["**", "!!**/dist", "!!**/dist-server"],
+    "maxSize": 4194304
+  },
+  "formatter": {
+    "enabled": true,
+    "indentStyle": "space",
+    "indentWidth": 2,
+    "lineWidth": 100
+  },
+  "linter": {
+    "enabled": true,
+    "rules": {
+      "preset": "recommended"
+    }
+  },
+  "javascript": {
+    "formatter": {
+      "quoteStyle": "single",
+      "semicolons": "always"
+    }
+  },
+  "assist": {
+    "enabled": true,
+    "actions": {
+      "source": {
+        "organizeImports": "on"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["src/core/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "phaser": "core is pure logic: it must not depend on Phaser, the view layers or platform code (see ARCHITECTURE.md)"
+                },
+                "patterns": [
+                  {
+                    "group": [
+                      "**/game/**",
+                      "**/ui/**",
+                      "**/platform/**",
+                      "**/debug/**",
+                      "**/content/**",
+                      "**/app/**"
+                    ],
+                    "message": "core is pure logic: it must not depend on Phaser, the view layers or platform code (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/content/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "phaser": "content is data: it may only use core (see ARCHITECTURE.md)"
+                },
+                "patterns": [
+                  {
+                    "group": [
+                      "**/game/**",
+                      "**/ui/**",
+                      "**/platform/**",
+                      "**/debug/**",
+                      "**/app/**"
+                    ],
+                    "message": "content is data: it may only use core (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/ui/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "phaser": "ui is HTML/CSS: it talks to the game only through core state and actions (see ARCHITECTURE.md)"
+                },
+                "patterns": [
+                  {
+                    "group": ["**/game/**"],
+                    "message": "ui is HTML/CSS: it talks to the game only through core state and actions (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["server/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "phaser": "server runs the campaign with core and content: it must not depend on Phaser, the view layers or browser code (see ARCHITECTURE.md)"
+                },
+                "patterns": [
+                  {
+                    "group": [
+                      "**/game/**",
+                      "**/ui/**",
+                      "**/platform/**",
+                      "**/debug/**",
+                      "**/app/**"
+                    ],
+                    "message": "server runs the campaign with core and content: it must not depend on Phaser, the view layers or browser code (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/game/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["**/ui/**"],
+                    "message": "game only renders state: it must not depend on the ui (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/platform/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "paths": {
+                  "phaser": "platform adapts the device: it must not depend on game or ui (see ARCHITECTURE.md)"
+                },
+                "patterns": [
+                  {
+                    "group": ["**/game/**", "**/ui/**"],
+                    "message": "platform adapts the device: it must not depend on game or ui (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/game/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["**/ui/**", "**/debug/**"],
+                    "message": "game draws the state: it must not reach into the HTML ui (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "includes": ["src/platform/**"],
+      "linter": {
+        "rules": {
+          "style": {
+            "noRestrictedImports": {
+              "level": "error",
+              "options": {
+                "patterns": [
+                  {
+                    "group": ["**/game/**", "**/ui/**", "**/debug/**"],
+                    "message": "platform adapts the device: it must not depend on the game or the ui (see ARCHITECTURE.md)"
+                  }
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

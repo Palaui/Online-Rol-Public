@@ -1,0 +1,58 @@
+{
+  "name": "online-rol",
+  "private": true,
+  "version": "0.27.28",
+  "phase": "S",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "mobile": "vite --host",
+    "build": "npm run typecheck && vite build && npm run build:server",
+    "build:server": "vite build --config server/vite.config.ts",
+    "server": "node --watch server/main.ts",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lab": "vitest run --config vitest.lab.config.ts",
+    "balance": "vitest run tests/content/balance.test.ts --reporter=verbose",
+    "test:watch": "vitest",
+    "typecheck": "tsc && tsc -p scripts",
+    "lint": "biome check --error-on-warnings . && node scripts/check-no-comments.ts",
+    "lint:fix": "biome check --write .",
+    "prepare": "simple-git-hooks",
+    "reports:pull": "node scripts/reportsPull.ts",
+    "simulations:pull": "node scripts/simulationsPull.ts",
+    "world:pull": "node scripts/worldPull.ts && biome format --write src/content/world.json",
+    "art:kit": "node scripts/artKit.ts",
+    "decor:kit": "node scripts/decorKit.ts && biome format --write src/content/decor.json"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.15",
+    "@types/node": "^24.19.2",
+    "@types/ws": "^8.18.2",
+    "lint-staged": "^17.6.0",
+    "oxc-parser": "^0.153.0",
+    "sharp": "^0.35.5",
+    "simple-git-hooks": "^2.14.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.4",
+    "vitest": "5.0.3"
+  },
+  "simple-git-hooks": {
+    "pre-commit": "node scripts/check-protected-branch.ts && npx lint-staged && npm run typecheck",
+    "pre-merge-commit": "node scripts/check-protected-branch.ts merge",
+    "commit-msg": "node scripts/check-commit-msg.ts $1",
+    "pre-push": "node scripts/check-protected-branch.ts push"
+  },
+  "lint-staged": {
+    "*.{js,mjs,cjs,jsx}": "node scripts/reject-js-files.ts",
+    "*.{ts,tsx,mts,cts}": [
+      "node scripts/check-no-comments.ts",
+      "vitest related --run --passWithNoTests"
+    ],
+    "*": "biome check --write --no-errors-on-unmatched --files-ignore-unknown=true"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1",
+    "ws": "^8.22.0"
+  }
+}
